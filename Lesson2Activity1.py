@@ -1,0 +1,5 @@
+print("Hello world")
+print(3)
+print("Welcome \n")
+print("This is addition" , 3+2)
+print("Hello " , end="*")
